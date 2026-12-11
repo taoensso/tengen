@@ -81,7 +81,7 @@
                (assert (not (contains? args-map :render))
                  "Ambiguous render body: provided as both a :render value and implicit final arg"))
 
-           have-arg?   (set (keys args-map)) ; For existance check w/o val eval
+           have-arg?   (set (keys args-map)) ; For existence check w/o val eval
            render-body (if implicit-render-body? (last args) (:render args-map))
            _           (assert render-body "No (nil) render body provided")
 
